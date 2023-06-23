@@ -1,3 +1,5 @@
 Welcome to the Icarus-bt wiki!
 
-Here you will see explanations of all of the various features currently implemented into Icarus-bt
+![](https://github.com/devthakker/Icarus-bt/blob/master/preview.jpg)
+
+Icarus is a Python package designed to facilitate the backtesting of trading strategies. It provides a framework to simulate and evaluate trading decisions based on historical data. 
