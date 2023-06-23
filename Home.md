@@ -7,4 +7,4 @@ Icarus is a Python package designed to facilitate the backtesting of trading str
 Sections
 ***
 
-Installation 
+[Installation](https://github.com/devthakker/icarus-bt/wiki/installation) 
