@@ -1,3 +1,7 @@
+
+
+## The following is a step by step process of setting up Icarus-bt on your machine
+
 First, if you do not have pip installed enter the following commands sequentially
 
 `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py`
