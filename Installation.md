@@ -20,7 +20,7 @@ If you would like to setup a virtual environment for Icarus-bt follow these step
 
 Next, you need to activate the virtual environment 
 
-2. source [venv name]/bin/activate
+2. `source [venv name]/bin/activate`
 
 Then install the latest distribution with pip
 
